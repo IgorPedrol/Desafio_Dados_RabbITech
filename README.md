@@ -6,7 +6,7 @@ Solução completa de Business Intelligence desenvolvida em **Power BI** para o 
 
 ## Visão Geral do Dashboard
 
-![Dashboard Rabbitech — Performance Comercial 2025](docs/assets/dashboard_visao_geral.jpg)
+![Dashboard Rabbitech — Performance Comercial 2025](docs/assets/PrintDashboard.png)
 
 O painel foi estruturado em grade `1280 × 720` com tema customizado baseado nos tokens visuais da Rabbitech ([`src/theme/rabbitech_theme.json`](src/theme/rabbitech_theme.json)) e responde de forma direta às perguntas do time comercial:
 
@@ -55,7 +55,7 @@ Desafio_Dados_RabbITech/
 │       └── vendas_brutas.csv             # Base bruta original imutável (232 linhas)
 ├── docs/
 │   ├── assets/
-│   │   ├── dashboard_visao_geral.jpg     # Captura do painel executivo
+│   │   ├── PrintDashboard.png            # Captura do painel executivo
 │   │   └── modelo_star_schema.png        # Captura do modelo dimensional
 │   └── tratamento_dados.md               # Documentação de ETL, reconciliação e "Uso de IA"
 ├── scripts/
