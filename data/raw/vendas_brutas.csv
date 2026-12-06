@@ -1,0 +1,233 @@
+data,regiao,produto,quantidade,valor,vendedor
+11/04/2025,Norte,Plano Enterprise,10,8990,Carla Dias
+14-03-2025,Sudeste,Suporte Premium,4,1596,Diego Alves
+04/08/2025,sudeste,Plano Basico,12,1188,Elisa Prado
+29-09-2025,sul,Plano Enterprise,12,10788,Bruno Lima
+28-04-2025,Centro Oeste,Plano Enterprise,2,1798,Diego Alves
+2025-02-27,Nordeste,Plano Pro,3,747,Ana Souza
+19-02-2025,norte,Consultoria,7,10500,Diego Alves
+09-05-2025,SUL,Plano Basico,15,1485,Ana Souza
+23/07/2025,Nordeste,Plano Basico,1,99,Bruno Lima
+22-10-2025,SUDESTE,Plano Enterprise,10,8990,Ana Souza
+2025-07-03,norte,Plano Pro,2,498,Diego Alves
+16/02/2025,nordeste,Plano Enterprise,6,5394,Ana Souza
+13-09-2025,Norte,Plano Pro,5,1245,Elisa Prado
+02/05/2025,sudeste,Suporte Premium,10,3990,Carla Dias
+14-02-2025,Norte,Plano Basico,2,198,Bruno Lima
+2025-08-03,SUL,Plano Pro,14,3486,Carla Dias
+2025-10-09,SUDESTE,Suporte Premium,14,5586,Ana Souza
+07/02/2025,Norte,Consultoria,8,12000,Diego Alves
+15-07-2025,nordeste,Plano Enterprise,1,899,Diego Alves
+21/03/2025,sudeste,Suporte Premium,7,2793,
+2025-06-24,nordeste,Plano Pro,8,1992,Ana Souza
+14/02/2025,Norte,Consultoria,10,15000,Elisa Prado
+08-06-2025,norte,Plano Enterprise,1,899,Bruno Lima
+09/07/2025,Nordeste,Plano Basico,3,297,Bruno Lima
+09/10/2025,nordeste,Plano Enterprise,5,4495,Carla Dias
+23/09/2025,sudeste,Plano Pro,11,2739,Elisa Prado
+2025-05-12,SUL,Suporte Premium,9,3591,Diego Alves
+2025-05-28,sudeste,Plano Basico,13,1287,Ana Souza
+06-08-2025,nordeste,Plano Enterprise,4,3596,Diego Alves
+21/02/2025,nordeste,Plano Enterprise,3,2697,Carla Dias
+04/03/2025,sul,Suporte Premium,9,3591,Elisa Prado
+2025-06-21,Nordeste,Suporte Premium,11,4389,Diego Alves
+2025-09-06,SUDESTE,Suporte Premium,13,5187,Bruno Lima
+15-05-2025,SUL,Plano Basico,14,1386,Carla Dias
+11-01-2025,Centro-Oeste,Suporte Premium,4,1596,Ana Souza
+2025-06-28,sul,Plano Enterprise,3,2697,Diego Alves
+2025-06-11,Centro Oeste,Plano Pro,4,996,Bruno Lima
+2025-07-05,Norte,Plano Pro,7,1743,Elisa Prado
+2025-09-08,sudeste,Plano Enterprise,4,3596,Ana Souza
+21/08/2025,Norte,Plano Enterprise,7,6293,Carla Dias
+2025-06-14,SUL,Consultoria,4,6000,
+2025-06-17,norte,Plano Enterprise,13,11687,Diego Alves
+08-06-2025,Nordeste,Plano Enterprise,13,11687,Bruno Lima
+15/07/2025,sul,Plano Basico,3,297,Elisa Prado
+01/08/2025,centro-oeste,Plano Basico,5,495,Carla Dias
+15/07/2025,sul,Plano Basico,3,297,Elisa Prado
+2025-08-29,norte,Plano Enterprise,12,10788,Ana Souza
+2025-07-20,Centro Oeste,Plano Basico,5,495,Elisa Prado
+31-03-2025,norte,Plano Pro,13,3237,Bruno Lima
+06-02-2025,SUL,Plano Pro,3,747,Diego Alves
+20/06/2025,sul,Plano Pro,13,3237,Ana Souza
+2025-01-11,Nordeste,Plano Pro,13,3237,Elisa Prado
+2025-08-29,sul,Plano Enterprise,5,4495,Bruno Lima
+2025-05-22,SUL,Plano Enterprise,13,11687,Bruno Lima
+2025-05-27,norte,Consultoria,8,12000,Diego Alves
+20/04/2025,Norte,Plano Pro,3,747,Bruno Lima
+2025-01-16,norte,Consultoria,11,16500,Ana Souza
+27/01/2025,Norte,Plano Basico,7,693,Diego Alves
+01-09-2025,Sul,Consultoria,2,3000,Carla Dias
+2025-04-19,Norte,Plano Basico,6,594,Elisa Prado
+2025-02-20,norte,Plano Basico,4,396,Bruno Lima
+2025-05-28,sudeste,Plano Basico,13,1287,Ana Souza
+28-07-2025,Sul,Plano Pro,13,,Bruno Lima
+07-03-2025,Centro-Oeste,Consultoria,9,13500,
+2025-08-20,sudeste,Plano Enterprise,2,1798,Ana Souza
+2025-03-30,SUL,Consultoria,8,12000,Elisa Prado
+21/02/2025,SUDESTE,Consultoria,1,1500,Bruno Lima
+01-05-2025,Nordeste,Plano Pro,3,747,
+2025-02-06,sul,Suporte Premium,12,4788,Elisa Prado
+16/06/2025,Centro Oeste,Plano Enterprise,8,7192,Elisa Prado
+2025-10-21,Norte,Suporte Premium,15,5985,
+17/02/2025,sudeste,Plano Enterprise,10,8990,Carla Dias
+2025-09-09,Sudeste,Plano Basico,8,792,Bruno Lima
+2025-07-10,Centro-Oeste,Suporte Premium,9,3591,Elisa Prado
+01-01-2025,Nordeste,Suporte Premium,7,2793,Bruno Lima
+2025-05-29,Norte,Plano Enterprise,3,2697,Elisa Prado
+09/06/2025,nordeste,Suporte Premium,8,3192,Ana Souza
+21-02-2025,Centro Oeste,Suporte Premium,1,399,Carla Dias
+04-05-2025,norte,Consultoria,13,19500,Ana Souza
+09-04-2025,Sudeste,Plano Pro,13,3237,Carla Dias
+2025-05-02,norte,Consultoria,4,6000,Diego Alves
+07-03-2025,Centro-Oeste,Consultoria,9,13500,
+2025-03-09,Nordeste,Suporte Premium,6,2394,Ana Souza
+2025-10-01,Centro Oeste,Plano Pro,10,2490,Elisa Prado
+28-08-2025,nordeste,Plano Enterprise,9,8091,Elisa Prado
+2025-10-17,nordeste,Plano Enterprise,2,,Elisa Prado
+23-03-2025,norte,Plano Enterprise,3,2697,Bruno Lima
+2025-07-04,Centro Oeste,Suporte Premium,13,5187,Elisa Prado
+20/10/2025,Centro Oeste,Plano Basico,8,792,Elisa Prado
+2025-10-11,nordeste,Suporte Premium,4,1596,Carla Dias
+10/02/2025,nordeste,Consultoria,10,15000,Diego Alves
+14-07-2025,SUL,Suporte Premium,5,,Diego Alves
+28-08-2025,Nordeste,Plano Basico,11,1089,Elisa Prado
+24/10/2025,Centro Oeste,Suporte Premium,6,2394,Carla Dias
+24/10/2025,Sul,Plano Enterprise,6,5394,Diego Alves
+24/07/2025,Nordeste,Plano Enterprise,6,5394,Elisa Prado
+2025-04-12,Centro-Oeste,Plano Basico,3,297,Diego Alves
+16-05-2025,norte,Plano Basico,2,198,Diego Alves
+2025-10-10,Norte,Suporte Premium,9,3591,Bruno Lima
+10/07/2025,norte,Plano Enterprise,11,9889,Elisa Prado
+2025-07-20,Centro Oeste,Plano Basico,5,495,Elisa Prado
+20/05/2025,Nordeste,Plano Pro,3,747,Bruno Lima
+2025-10-15,nordeste,Consultoria,4,6000,Elisa Prado
+2025-07-12,Sul,Suporte Premium,13,5187,Bruno Lima
+04/08/2025,Centro Oeste,Plano Basico,14,,Elisa Prado
+2025-07-06,Nordeste,Plano Pro,11,2739,Ana Souza
+08-02-2025,Sul,Plano Enterprise,14,12586,Elisa Prado
+2025-09-28,centro-oeste,Plano Basico,15,1485,Bruno Lima
+25-01-2025,nordeste,Plano Basico,13,1287,Carla Dias
+05-03-2025,sul,Plano Pro,3,747,Carla Dias
+2025-06-24,nordeste,Plano Pro,8,1992,Ana Souza
+16/08/2025,sul,Plano Basico,11,1089,Carla Dias
+2025-10-09,nordeste,Plano Pro,15,3735,Elisa Prado
+13-09-2025,Centro-Oeste,Suporte Premium,10,3990,Bruno Lima
+14/01/2025,sudeste,Suporte Premium,6,2394,Bruno Lima
+2025-06-20,Nordeste,Consultoria,9,13500,Diego Alves
+2025-04-12,Nordeste,Suporte Premium,13,5187,Elisa Prado
+30/06/2025,norte,Suporte Premium,12,4788,Elisa Prado
+2025-03-21,norte,Plano Enterprise,10,8990,Diego Alves
+04/08/2025,sudeste,Plano Enterprise,11,9889,Diego Alves
+2025-02-10,Norte,Suporte Premium,13,5187,Bruno Lima
+2025-01-03,Norte,Plano Pro,13,3237,Elisa Prado
+2025-09-07,nordeste,Consultoria,1,1500,Diego Alves
+15-08-2025,centro-oeste,Suporte Premium,8,3192,Bruno Lima
+2025-10-03,norte,Plano Enterprise,11,9889,Elisa Prado
+18-03-2025,sudeste,Suporte Premium,9,3591,Bruno Lima
+26-04-2025,norte,Consultoria,5,7500,Elisa Prado
+03/05/2025,Norte,Plano Enterprise,8,7192,Carla Dias
+2025-10-13,Nordeste,Plano Pro,14,3486,Ana Souza
+14/08/2025,Nordeste,Consultoria,12,18000,Diego Alves
+2025-02-03,Centro Oeste,Plano Enterprise,4,3596,Diego Alves
+23-07-2025,Nordeste,Consultoria,1,1500,Carla Dias
+2025-09-20,nordeste,Plano Basico,5,495,Elisa Prado
+15/10/2025,Centro-Oeste,Plano Basico,11,1089,Diego Alves
+2025-10-23,Nordeste,Consultoria,1,1500,Elisa Prado
+2025-03-06,SUL,Plano Enterprise,6,5394,Diego Alves
+11/05/2025,Nordeste,Plano Basico,8,792,Diego Alves
+26-09-2025,Nordeste,Plano Pro,5,1245,Bruno Lima
+12/04/2025,SUDESTE,Plano Pro,11,2739,Bruno Lima
+2025-08-29,nordeste,Consultoria,13,19500,Carla Dias
+06-07-2025,Sul,Plano Pro,14,3486,Elisa Prado
+26-01-2025,Norte,Plano Basico,9,891,Ana Souza
+02/01/2025,nordeste,Plano Enterprise,7,6293,Elisa Prado
+25-04-2025,SUDESTE,Plano Basico,13,1287,Ana Souza
+04-08-2025,SUDESTE,Plano Basico,8,792,Diego Alves
+23/07/2025,Nordeste,Plano Basico,1,99,Bruno Lima
+06-07-2025,sul,Suporte Premium,5,1995,Diego Alves
+2025-05-17,Norte,Consultoria,10,15000,Bruno Lima
+2025-09-08,sudeste,Plano Enterprise,4,3596,Ana Souza
+25-08-2025,Centro Oeste,Plano Basico,8,792,Elisa Prado
+25/02/2025,Centro-Oeste,Suporte Premium,1,399,Elisa Prado
+31-01-2025,Sudeste,Plano Pro,5,1245,Ana Souza
+25-02-2025,norte,Plano Enterprise,7,6293,Elisa Prado
+2025-10-22,sul,Plano Basico,8,792,Diego Alves
+28-02-2025,Centro Oeste,Plano Pro,7,1743,Diego Alves
+2025-02-26,SUL,Consultoria,10,15000,Ana Souza
+22-06-2025,Sudeste,Plano Basico,1,99,Elisa Prado
+2025-08-23,Nordeste,Plano Pro,12,2988,Elisa Prado
+10/01/2025,sudeste,Suporte Premium,7,2793,Elisa Prado
+26-07-2025,SUDESTE,Suporte Premium,8,3192,Diego Alves
+2025-02-08,sudeste,Consultoria,12,18000,Elisa Prado
+27-07-2025,sul,Plano Pro,10,2490,
+11/02/2025,Centro Oeste,Suporte Premium,6,2394,Carla Dias
+2025-09-08,norte,Plano Enterprise,6,5394,Elisa Prado
+08-03-2025,Sudeste,Plano Enterprise,7,6293,Diego Alves
+2025-10-15,centro-oeste,Plano Pro,8,1992,Elisa Prado
+2025-10-11,Centro-Oeste,Plano Pro,6,1494,Bruno Lima
+12/05/2025,SUL,Suporte Premium,12,4788,Ana Souza
+27/08/2025,Centro-Oeste,Plano Basico,8,792,Carla Dias
+15-08-2025,nordeste,Suporte Premium,1,399,Carla Dias
+08/06/2025,Nordeste,Plano Pro,14,3486,Bruno Lima
+04/10/2025,Centro Oeste,Plano Enterprise,14,12586,Bruno Lima
+11-01-2025,Sul,Plano Pro,8,1992,Ana Souza
+18/03/2025,SUDESTE,Plano Pro,15,3735,Carla Dias
+2025-08-17,nordeste,Plano Enterprise,11,9889,Ana Souza
+2025-01-28,SUL,Plano Enterprise,2,1798,Bruno Lima
+01-07-2025,Norte,Plano Enterprise,10,8990,Carla Dias
+28-03-2025,sudeste,Suporte Premium,11,4389,Elisa Prado
+22-03-2025,sul,Suporte Premium,4,1596,Ana Souza
+2025-01-15,Nordeste,Plano Enterprise,6,5394,Carla Dias
+15-05-2025,norte,Plano Basico,11,1089,Bruno Lima
+23-09-2025,norte,Plano Pro,10,2490,Diego Alves
+2025-04-28,sudeste,Plano Basico,9,891,Bruno Lima
+2025-10-02,Norte,Suporte Premium,5,1995,Elisa Prado
+2025-04-25,Nordeste,Plano Enterprise,13,11687,Bruno Lima
+25-09-2025,nordeste,Consultoria,7,10500,Elisa Prado
+2025-06-04,Sudeste,Consultoria,11,16500,Elisa Prado
+14-02-2025,nordeste,Plano Basico,9,891,Elisa Prado
+10-10-2025,Centro-Oeste,Plano Pro,7,1743,Elisa Prado
+04/09/2025,Nordeste,Consultoria,2,3000,Bruno Lima
+2025-08-23,Nordeste,Plano Basico,13,1287,Bruno Lima
+02/10/2025,Sudeste,Plano Enterprise,3,2697,Elisa Prado
+26-07-2025,SUDESTE,Suporte Premium,8,3192,Diego Alves
+20/05/2025,Centro-Oeste,Consultoria,2,3000,Bruno Lima
+20-03-2025,Norte,Plano Basico,14,1386,Ana Souza
+05/05/2025,centro-oeste,Consultoria,9,13500,Elisa Prado
+16-05-2025,norte,Plano Basico,2,198,Diego Alves
+20-03-2025,norte,Plano Enterprise,8,7192,Ana Souza
+20/03/2025,nordeste,Consultoria,14,21000,Diego Alves
+2025-01-24,Norte,Plano Basico,4,396,Carla Dias
+21/01/2025,nordeste,Plano Basico,2,198,Bruno Lima
+2025-06-09,Centro-Oeste,Plano Enterprise,10,8990,Diego Alves
+08-08-2025,norte,Plano Pro,3,747,Elisa Prado
+2025-10-04,Centro Oeste,Consultoria,4,6000,Diego Alves
+2025-10-17,nordeste,Plano Enterprise,2,,Elisa Prado
+2025-04-20,norte,Plano Enterprise,9,8091,Diego Alves
+01/10/2025,nordeste,Suporte Premium,1,399,Elisa Prado
+16-10-2025,Sudeste,Consultoria,3,4500,Diego Alves
+08/04/2025,Sul,Suporte Premium,12,4788,Elisa Prado
+04/05/2025,Centro-Oeste,Plano Pro,8,1992,Carla Dias
+2025-05-13,nordeste,Plano Pro,5,1245,Diego Alves
+20/05/2025,Nordeste,Plano Pro,3,747,Bruno Lima
+2025-08-05,nordeste,Plano Pro,14,3486,Ana Souza
+2025-02-07,Nordeste,Plano Basico,3,297,Carla Dias
+2025-07-29,Sul,Plano Basico,5,495,Diego Alves
+28-05-2025,nordeste,Plano Basico,11,1089,Bruno Lima
+04-05-2025,SUDESTE,Plano Enterprise,3,2697,Ana Souza
+04-02-2025,sul,Plano Basico,15,1485,Elisa Prado
+11/09/2025,Norte,Consultoria,2,3000,Carla Dias
+2025-09-09,SUDESTE,Plano Enterprise,8,7192,Diego Alves
+30-08-2025,SUL,Consultoria,8,12000,
+22-05-2025,SUDESTE,Plano Pro,2,498,Bruno Lima
+10-07-2025,SUDESTE,Suporte Premium,14,5586,Ana Souza
+26-01-2025,norte,Plano Pro,10,2490,Carla Dias
+11/09/2025,sul,Plano Pro,6,1494,Carla Dias
+05/01/2025,Centro Oeste,Plano Basico,2,198,Elisa Prado
+11/02/2025,norte,Consultoria,10,15000,Diego Alves
+2025-10-01,Nordeste,Plano Basico,9,891,Carla Dias
+03-06-2025,nordeste,Plano Enterprise,7,6293,Carla Dias
+30-07-2025,Sul,Plano Pro,2,498,Elisa Prado
+26-01-2025,norte,Plano Pro,10,2490,Carla Dias
+08-01-2025,Norte,Plano Pro,14,3486,Ana Souza
