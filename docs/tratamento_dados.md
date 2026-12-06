@@ -7,7 +7,7 @@ Este documento registra todas as decisões de engenharia de dados, regras de lim
 ## 1. Origem dos Dados
 
 - **Fonte adotada:** arquivo local imutável [`data/raw/vendas_brutas.csv`](../data/raw/vendas_brutas.csv) (codificação `UTF-8`, delimitador `,`, `232` linhas de dados + `1` linha de cabeçalho, `6` colunas: `data`, `regiao`, `produto`, `quantidade`, `valor`, `vendedor`).
-- **Relação com a API do desafio:** o enunciado oferece como alternativa o endpoint local `GET http://localhost:3001/sales.csv`. Optou-se por versionar e consumir o CSV bruto diretamente na camada `raw` (mantendo-o inalterado) para garantir reprodutibilidade offline da auditoria e abertura imediata do `.pbix` sem dependência de servidor local ativo, preservando exatamente o mesmo payload entregue pela API.
+- **Relação com a API do desafio:** o enunciado oferece como alternativa o endpoint local `GET http://localhost:3001/sales.csv`. Optei por versionar e consumir o CSV bruto diretamente na camada `raw` (mantendo-o inalterado) para garantir reprodutibilidade offline da auditoria e abertura imediata do `.pbix` sem dependência de servidor local ativo, preservando exatamente o mesmo payload entregue pela API.
 - **Pipeline documentado:** implementado no Power Query (`src/powerquery/fVendas.m` e `src/powerquery/dCalendario.m`) e validado de forma independente pelo script zero-dependência [`scripts/audit_and_validate.py`](../scripts/audit_and_validate.py).
 
 ---
@@ -132,7 +132,7 @@ Todos os valores abaixo foram reconciliados com 100% de exatidão entre o Power 
 
 ### Ferramentas utilizadas
 - **Google Gemini (Web):** apoio no planejamento arquitetural do repositório, auditoria exploratória inicial da base bruta, estruturação de issues no GitHub Flow, revisão das fórmulas M/DAX e criação da especificação do script de auditoria.
-- **Antigravity (agente de desenvolvimento local):** automação da geração e refino dos visuais do relatório via formato **PBIR (`.pbip`)**, adaptação do tema JSON para a identidade visual da Rabbitech, execução da auditoria em Python e organização do fluxo Git.
+- **Antigravity (agente de desenvolvimento local):** automação da geração e refino dos visuais do relatório via formato **PBIR (`.pbip`)**, adaptação do tema JSON para a identidade visual da Rabbitech e organização do fluxo Git.
 
 ### Etapas em que a IA apoiou
 1. **Diagnóstico da base bruta:** levantamento dos 3 formatos mistos de data, das 13 variações de região, dos 12 pares duplicados e da relação entre registros duplicados e campos nulos.
