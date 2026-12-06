@@ -1,4 +1,4 @@
-# Rabbitech Sales BI — Painel Executivo de Performance Comercial
+# Rabbitech Sales BI — Painel Executivo de Performance Comercial - Igor Pedrol
 
 Solução completa de Business Intelligence desenvolvida em **Power BI** para o desafio técnico de Dados da **Rabbitech**, cobrindo auditoria da base bruta, pipeline ETL documentado em Power Query (M), modelagem Star Schema, camada semântica em DAX, reconciliação independente em Python e painel executivo alinhado à identidade visual da marca.
 
