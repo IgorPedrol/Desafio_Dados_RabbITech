@@ -1,0 +1,13 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python (para nosso script de auditoria)
+__pycache__/
+*.py[cod]
+.venv/
+
+# Temporários
+*.tmp
+~$*
