@@ -1,0 +1,61 @@
+// =============================================================================
+// CAMADA SEMÂNTICA - MEDIDAS DAX (_Medidas)
+// Projeto: Rabbitech Sales BI - Igor Pedrol
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. KPIs OBRIGATÓRIOS (Contexto de filtro: Região, Produto, Mês e Vendedor)
+// -----------------------------------------------------------------------------
+
+// Formato: Moeda (R$ Português - Brasil, 2 casas decimais)
+Receita Total =
+SUM ( fVendas[Valor] )
+
+// Formato: Número Inteiro (separador de milhar)
+Qtd Vendas =
+COUNTROWS ( fVendas )
+
+// Formato: Moeda (R$ Português - Brasil, 2 casas decimais)
+Ticket Medio =
+DIVIDE (
+    [Receita Total],
+    [Qtd Vendas]
+)
+
+// -----------------------------------------------------------------------------
+// 2. INDICADORES COMPLEMENTARES E INTELIGÊNCIA TEMPORAL
+// -----------------------------------------------------------------------------
+
+// Formato: Número Inteiro (separador de milhar)
+Qtd Unidades =
+SUM ( fVendas[Quantidade] )
+
+// Formato: Moeda (R$ Português - Brasil, 2 casas decimais)
+Receita Mes Anterior =
+CALCULATE (
+    [Receita Total],
+    PREVIOUSMONTH ( dCalendario[Data] )
+)
+
+// Formato: Porcentagem (1 casa decimal)
+// Guarda ISBLANK evita falso -100% em meses futuros sem vendas
+Variacao MoM % =
+VAR ReceitaAtual = [Receita Total]
+VAR ReceitaAnterior = [Receita Mes Anterior]
+RETURN
+    IF (
+        ISBLANK ( ReceitaAtual ) || ISBLANK ( ReceitaAnterior ),
+        BLANK (),
+        DIVIDE ( ReceitaAtual - ReceitaAnterior, ReceitaAnterior )
+    )
+
+// Formato: Porcentagem (1 casa decimal)
+Participacao Receita % =
+VAR ReceitaAtual = [Receita Total]
+VAR ReceitaTotalSelecionada =
+    CALCULATE (
+        [Receita Total],
+        ALLSELECTED ( fVendas )
+    )
+RETURN
+    DIVIDE ( ReceitaAtual, ReceitaTotalSelecionada )
